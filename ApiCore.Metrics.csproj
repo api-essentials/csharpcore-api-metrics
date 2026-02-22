@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.0</Version>
+    <PackageId>ApiCore.Metrics</PackageId>
+    <Authors>api-essentials</Authors>
+    <Description>Prometheus metrics, health, build info, and secure DB diagnostics under /aem.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="prometheus-net.AspNetCore" Version="8.2.0" />
+  </ItemGroup>
+
+</Project>
